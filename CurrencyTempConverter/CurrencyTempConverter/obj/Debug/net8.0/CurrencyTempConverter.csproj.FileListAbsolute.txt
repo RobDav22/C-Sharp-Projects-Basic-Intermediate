@@ -1,0 +1,14 @@
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\bin\Debug\net8.0\CurrencyTempConverter.exe
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\bin\Debug\net8.0\CurrencyTempConverter.deps.json
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\bin\Debug\net8.0\CurrencyTempConverter.runtimeconfig.json
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\bin\Debug\net8.0\CurrencyTempConverter.dll
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\bin\Debug\net8.0\CurrencyTempConverter.pdb
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\obj\Debug\net8.0\CurrencyTempConverter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\obj\Debug\net8.0\CurrencyTempConverter.AssemblyInfoInputs.cache
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\obj\Debug\net8.0\CurrencyTempConverter.AssemblyInfo.cs
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\obj\Debug\net8.0\CurrencyTempConverter.csproj.CoreCompileInputs.cache
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\obj\Debug\net8.0\CurrencyTempConverter.dll
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\obj\Debug\net8.0\refint\CurrencyTempConverter.dll
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\obj\Debug\net8.0\CurrencyTempConverter.pdb
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\obj\Debug\net8.0\CurrencyTempConverter.genruntimeconfig.cache
+C:\Users\andrea davila\source\repos\CurrencyTempConverter\CurrencyTempConverter\obj\Debug\net8.0\ref\CurrencyTempConverter.dll

@@ -1,0 +1,14 @@
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\bin\Debug\net8.0\Juego_Dados.exe
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\bin\Debug\net8.0\Juego_Dados.deps.json
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\bin\Debug\net8.0\Juego_Dados.runtimeconfig.json
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\bin\Debug\net8.0\Juego_Dados.dll
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\bin\Debug\net8.0\Juego_Dados.pdb
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\obj\Debug\net8.0\Juego_Dados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\obj\Debug\net8.0\Juego_Dados.AssemblyInfoInputs.cache
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\obj\Debug\net8.0\Juego_Dados.AssemblyInfo.cs
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\obj\Debug\net8.0\Juego_Dados.csproj.CoreCompileInputs.cache
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\obj\Debug\net8.0\Juego_Dados.dll
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\obj\Debug\net8.0\refint\Juego_Dados.dll
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\obj\Debug\net8.0\Juego_Dados.pdb
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\obj\Debug\net8.0\Juego_Dados.genruntimeconfig.cache
+C:\Users\andrea davila\source\repos\Juego_Dados\Juego_Dados\obj\Debug\net8.0\ref\Juego_Dados.dll

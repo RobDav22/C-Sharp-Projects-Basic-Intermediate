@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andrea davila\\source\\repos\\QuizGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F613C4C-A60A-4C30-9FE2-024F7BBD6759}|QuizGame\\QuizGame.csproj|c:\\users\\andrea davila\\source\\repos\\quizgame\\quizgame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F613C4C-A60A-4C30-9FE2-024F7BBD6759}|QuizGame\\QuizGame.csproj|solutionrelative:quizgame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\andrea davila\\source\\repos\\QuizGame\\QuizGame\\Program.cs",
+              "RelativeDocumentMoniker": "QuizGame\\Program.cs",
+              "ToolTip": "C:\\Users\\andrea davila\\source\\repos\\QuizGame\\QuizGame\\Program.cs",
+              "RelativeToolTip": "QuizGame\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAIAwwBwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T22:59:19.455Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

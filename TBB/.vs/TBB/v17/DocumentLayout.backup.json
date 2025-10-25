@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andrea davila\\source\\repos\\TBB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C95F46BA-01DE-44CB-8EC6-2F39CD388208}|TBB\\TBB.csproj|c:\\users\\andrea davila\\source\\repos\\tbb\\tbb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C95F46BA-01DE-44CB-8EC6-2F39CD388208}|TBB\\TBB.csproj|solutionrelative:tbb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C95F46BA-01DE-44CB-8EC6-2F39CD388208}|TBB\\TBB.csproj|c:\\users\\andrea davila\\source\\repos\\tbb\\tbb\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C95F46BA-01DE-44CB-8EC6-2F39CD388208}|TBB\\TBB.csproj|solutionrelative:tbb\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Unit.cs",
+              "DocumentMoniker": "C:\\Users\\andrea davila\\source\\repos\\TBB\\TBB\\Unit.cs",
+              "RelativeDocumentMoniker": "TBB\\Unit.cs",
+              "ToolTip": "C:\\Users\\andrea davila\\source\\repos\\TBB\\TBB\\Unit.cs*",
+              "RelativeToolTip": "TBB\\Unit.cs*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwDcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:56:42.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\andrea davila\\source\\repos\\TBB\\TBB\\Program.cs",
+              "RelativeDocumentMoniker": "TBB\\Program.cs",
+              "ToolTip": "C:\\Users\\andrea davila\\source\\repos\\TBB\\TBB\\Program.cs*",
+              "RelativeToolTip": "TBB\\Program.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:55:11.814Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

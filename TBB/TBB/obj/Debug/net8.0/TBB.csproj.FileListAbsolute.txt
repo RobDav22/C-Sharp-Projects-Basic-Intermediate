@@ -1,0 +1,14 @@
+C:\Users\andrea davila\source\repos\TBB\TBB\bin\Debug\net8.0\TBB.exe
+C:\Users\andrea davila\source\repos\TBB\TBB\bin\Debug\net8.0\TBB.deps.json
+C:\Users\andrea davila\source\repos\TBB\TBB\bin\Debug\net8.0\TBB.runtimeconfig.json
+C:\Users\andrea davila\source\repos\TBB\TBB\bin\Debug\net8.0\TBB.dll
+C:\Users\andrea davila\source\repos\TBB\TBB\bin\Debug\net8.0\TBB.pdb
+C:\Users\andrea davila\source\repos\TBB\TBB\obj\Debug\net8.0\TBB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andrea davila\source\repos\TBB\TBB\obj\Debug\net8.0\TBB.AssemblyInfoInputs.cache
+C:\Users\andrea davila\source\repos\TBB\TBB\obj\Debug\net8.0\TBB.AssemblyInfo.cs
+C:\Users\andrea davila\source\repos\TBB\TBB\obj\Debug\net8.0\TBB.csproj.CoreCompileInputs.cache
+C:\Users\andrea davila\source\repos\TBB\TBB\obj\Debug\net8.0\TBB.dll
+C:\Users\andrea davila\source\repos\TBB\TBB\obj\Debug\net8.0\refint\TBB.dll
+C:\Users\andrea davila\source\repos\TBB\TBB\obj\Debug\net8.0\TBB.pdb
+C:\Users\andrea davila\source\repos\TBB\TBB\obj\Debug\net8.0\TBB.genruntimeconfig.cache
+C:\Users\andrea davila\source\repos\TBB\TBB\obj\Debug\net8.0\ref\TBB.dll

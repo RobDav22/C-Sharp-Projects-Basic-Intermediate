@@ -1,0 +1,14 @@
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\bin\Debug\net8.0\MemoryMatch.exe
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\bin\Debug\net8.0\MemoryMatch.deps.json
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\bin\Debug\net8.0\MemoryMatch.runtimeconfig.json
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\bin\Debug\net8.0\MemoryMatch.dll
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\bin\Debug\net8.0\MemoryMatch.pdb
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\obj\Debug\net8.0\MemoryMatch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\obj\Debug\net8.0\MemoryMatch.AssemblyInfoInputs.cache
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\obj\Debug\net8.0\MemoryMatch.AssemblyInfo.cs
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\obj\Debug\net8.0\MemoryMatch.csproj.CoreCompileInputs.cache
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\obj\Debug\net8.0\MemoryMatch.dll
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\obj\Debug\net8.0\refint\MemoryMatch.dll
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\obj\Debug\net8.0\MemoryMatch.pdb
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\obj\Debug\net8.0\MemoryMatch.genruntimeconfig.cache
+C:\Users\andrea davila\source\repos\MemoryMatch\MemoryMatch\obj\Debug\net8.0\ref\MemoryMatch.dll

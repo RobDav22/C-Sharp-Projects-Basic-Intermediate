@@ -1,0 +1,14 @@
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\bin\Debug\net8.0\QuizGame.exe
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\bin\Debug\net8.0\QuizGame.deps.json
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\bin\Debug\net8.0\QuizGame.runtimeconfig.json
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\bin\Debug\net8.0\QuizGame.dll
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\bin\Debug\net8.0\QuizGame.pdb
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\obj\Debug\net8.0\QuizGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\obj\Debug\net8.0\QuizGame.AssemblyInfoInputs.cache
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\obj\Debug\net8.0\QuizGame.AssemblyInfo.cs
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\obj\Debug\net8.0\QuizGame.csproj.CoreCompileInputs.cache
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\obj\Debug\net8.0\QuizGame.dll
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\obj\Debug\net8.0\refint\QuizGame.dll
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\obj\Debug\net8.0\QuizGame.pdb
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\obj\Debug\net8.0\QuizGame.genruntimeconfig.cache
+C:\Users\andrea davila\source\repos\QuizGame\QuizGame\obj\Debug\net8.0\ref\QuizGame.dll

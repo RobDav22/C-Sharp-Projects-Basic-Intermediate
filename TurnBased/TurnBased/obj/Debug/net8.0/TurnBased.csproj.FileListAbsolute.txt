@@ -1,0 +1,14 @@
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\bin\Debug\net8.0\TurnBased.exe
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\bin\Debug\net8.0\TurnBased.deps.json
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\bin\Debug\net8.0\TurnBased.runtimeconfig.json
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\bin\Debug\net8.0\TurnBased.dll
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\bin\Debug\net8.0\TurnBased.pdb
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\obj\Debug\net8.0\TurnBased.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\obj\Debug\net8.0\TurnBased.AssemblyInfoInputs.cache
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\obj\Debug\net8.0\TurnBased.AssemblyInfo.cs
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\obj\Debug\net8.0\TurnBased.csproj.CoreCompileInputs.cache
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\obj\Debug\net8.0\TurnBased.dll
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\obj\Debug\net8.0\refint\TurnBased.dll
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\obj\Debug\net8.0\TurnBased.pdb
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\obj\Debug\net8.0\TurnBased.genruntimeconfig.cache
+C:\Users\andrea davila\source\repos\TurnBased\TurnBased\obj\Debug\net8.0\ref\TurnBased.dll

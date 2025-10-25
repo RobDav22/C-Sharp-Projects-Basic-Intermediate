@@ -1,0 +1,14 @@
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\bin\Debug\net8.0\ShapeArea.exe
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\bin\Debug\net8.0\ShapeArea.deps.json
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\bin\Debug\net8.0\ShapeArea.runtimeconfig.json
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\bin\Debug\net8.0\ShapeArea.dll
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\bin\Debug\net8.0\ShapeArea.pdb
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\obj\Debug\net8.0\ShapeArea.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\obj\Debug\net8.0\ShapeArea.AssemblyInfoInputs.cache
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\obj\Debug\net8.0\ShapeArea.AssemblyInfo.cs
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\obj\Debug\net8.0\ShapeArea.csproj.CoreCompileInputs.cache
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\obj\Debug\net8.0\ShapeArea.dll
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\obj\Debug\net8.0\refint\ShapeArea.dll
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\obj\Debug\net8.0\ShapeArea.pdb
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\obj\Debug\net8.0\ShapeArea.genruntimeconfig.cache
+C:\Users\andrea davila\source\repos\ShapeArea\ShapeArea\obj\Debug\net8.0\ref\ShapeArea.dll
